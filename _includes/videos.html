@@ -1,0 +1,29 @@
+{%- assign t = site.data.i18n[page.lang].music -%}
+{%- assign vids = site.data.music.videos | sort: "date" | reverse -%}
+{%- if vids.size > 0 %}
+<div class="videos">
+{%- for v in vids %}
+  <figure class="video">
+    <a class="video-thumb" href="https://www.youtube.com/watch?v={{ v.youtube }}" data-yt="{{ v.youtube }}" aria-label="{{ t.watch }}: {{ v.title }}">
+      <img src="https://i.ytimg.com/vi/{{ v.youtube }}/hqdefault.jpg" alt="" loading="lazy">
+      <span class="play" aria-hidden="true"></span>
+    </a>
+    <figcaption><span class="pub-title">{{ v.title }}</span>{% if v.note %}<br><span class="muted">{{ v.note }}</span>{% endif %}</figcaption>
+  </figure>
+{%- endfor %}
+</div>
+<script>
+document.querySelectorAll('.video-thumb').forEach(function (a) {
+  a.addEventListener('click', function (e) {
+    e.preventDefault();
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(a.dataset.yt) + '?autoplay=1';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture';
+    f.allowFullscreen = true; f.title = a.getAttribute('aria-label');
+    a.replaceWith(f);
+  });
+});
+</script>
+{%- else %}
+<p class="empty">{% if page.lang == "pt" %}Os vídeos vão aparecer aqui.{% else %}Videos will appear here.{% endif %}</p>
+{%- endif %}

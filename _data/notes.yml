@@ -1,0 +1,71 @@
+# Notas por tema. Os temas aparecem nesta ordem; um tema sem notas não aparece.
+#
+# Para publicar uma nota:
+#   1. coloque o PDF em assets/files/notas/
+#   2. acrescente (ou complete) uma entrada em "items", como no modelo abaixo
+# Uma nota com "pdf" vazio aparece como "em preparação".
+# A seção inteira aparece ou some com "notes" em _config.yml.
+#
+# Modelo:
+#    - title:   { pt: "Título", en: "Title" }
+#      summary: { pt: "Uma ou duas frases.", en: "One or two sentences." }
+#      language: pt                       # idioma do PDF: pt ou en
+#      date: 2027-01-15                   # última atualização
+#      pdf: /assets/files/notas/arquivo.pdf   # vazio = "em preparação"
+#      code: ""                           # opcional: link para códigos
+- topic: { pt: "Otimização", en: "Optimization" }
+  items:
+    - title:   { pt: "Métodos numéricos para otimização", en: "Numerical methods for optimization" }
+      summary: { pt: "Teoria de convergência e complexidade dos métodos de primeira e segunda ordem, de decomposição de operadores, de pontos interiores, estocásticos e online.", en: "Convergence and complexity theory of first- and second-order, operator splitting, interior-point, stochastic and online methods." }
+      language: en
+      date: 2026-12-30
+      pdf: /assets/files/notas/numerical-methods-for-optimization.pdf
+      code: ""
+- topic: { pt: "Análise numérica", en: "Numerical analysis" }
+  items:
+    - title:   { pt: "Análise numérica", en: "Numerical analysis" }
+      summary: { pt: "Condicionamento, estabilidade e aproximação: álgebra linear numérica, teoria da aproximação, quadratura e equações diferenciais e integrais.", en: "Conditioning, stability and approximation: numerical linear algebra, approximation theory, quadrature, and differential and integral equations." }
+      language: en
+      date: 2026-12-30
+      pdf: /assets/files/notas/numerical-analysis.pdf
+      code: ""
+- topic: { pt: "Problemas inversos", en: "Inverse problems" }
+  items:
+    - title:   { pt: "Problemas inversos: teoria da regularização e métodos numéricos", en: "Inverse problems: regularization theory and numerical methods" }
+      summary: { pt: "Regularização de problemas mal postos lineares e não lineares, métodos variacionais em imagens e problemas inversos para equações diferenciais parciais.", en: "Regularization of linear and nonlinear ill-posed problems, variational methods in imaging, and inverse problems for partial differential equations." }
+      language: en
+      date:
+      pdf: ""
+      code: ""
+- topic: { pt: "Pesquisa operacional", en: "Operations research" }
+  items:
+    - title:   { pt: "Modelagem em programação matemática", en: "Modeling in mathematical programming" }
+      summary: { pt: "Técnicas de formulação de problemas de decisão como modelos lineares, não lineares, inteiros mistos e disjuntivos, com aplicações em processos químicos.", en: "Techniques for formulating decision problems as linear, nonlinear, mixed-integer and disjunctive models, with applications to chemical processes." }
+      language: pt
+      date: 2026-12-30
+      pdf: /assets/files/notas/modelagem-programacao-matematica.pdf
+      code: ""
+- topic: { pt: "Equações diferenciais parciais", en: "Partial differential equations" }
+  items:
+    - title:   { pt: "Métodos numéricos para equações diferenciais parciais", en: "Numerical methods for partial differential equations" }
+      summary: { pt: "Diferenças finitas, leis de conservação, métodos espectrais, splitting e dinâmica dos fluidos computacional.", en: "Finite differences, conservation laws, spectral methods, splitting, and computational fluid dynamics." }
+      language: en
+      date:
+      pdf: ""
+      code: ""
+- topic: { pt: "Modelagem matemática", en: "Mathematical modeling" }
+  items:
+    - title:   { pt: "Fenômenos de transporte e fluidos", en: "Transport phenomena and fluids" }
+      summary: { pt: "Dedução das equações de transporte a partir de princípios de conservação e da termodinâmica do não equilíbrio.", en: "Derivation of the transport equations from conservation principles and nonequilibrium thermodynamics." }
+      language: pt
+      date:
+      pdf: ""
+      code: ""
+- topic: { pt: "Análise", en: "Analysis" }
+  items:
+    - title:   { pt: "Análise funcional", en: "Functional analysis" }
+      summary: { pt: "", en: "" }
+      language:
+      date:
+      pdf: ""
+      code: ""

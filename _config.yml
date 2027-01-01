@@ -1,0 +1,71 @@
+# ------------------------------------------------------------------
+# Configurações gerais do site / General site settings
+# ------------------------------------------------------------------
+title: Christian Oliveira
+author:
+  name: Christian Oliveira
+  full_name: Christian Júnior de Oliveira
+  email: "christianjunioroliveira [at] yahoo.com.br"   # sem arroba, por causa dos robôs de spam
+  photo: /assets/img/foto.jpg
+  github: coliveira199
+  orcid: "0009-0000-9243-9843"
+  lattes: "http://lattes.cnpq.br/4367062957436462"
+  scholar: "https://scholar.google.com/citations?user=LiWdusAAAAAJ"
+  arxiv: ""                            # URL da sua página no arXiv
+  linkedin: "https://www.linkedin.com/in/christian-oliveira-391774111"
+  openreview: "https://openreview.net/profile?id=~Christian_J%C3%BAnior_de_Oliveira1"
+  cv_pdf: "/assets/files/cv/cv-christian-oliveira.pdf"   # em inglês, sem telefone
+
+url: "https://coliveira199.github.io"
+baseurl: ""
+
+# ------------------------------------------------------------------
+# Seção de música (choro, partituras, vídeos)
+# true = aparece no menu e as páginas ficam no ar
+# false = some do menu e as páginas redirecionam para o início
+# ------------------------------------------------------------------
+music: true
+
+# ------------------------------------------------------------------
+# Seção de notas (textos por tema; lista em _data/notes.yml)
+# true mostra a seção (notas sem PDF aparecem como "em preparação"); false a esconde.
+# ------------------------------------------------------------------
+notes: true
+
+# ------------------------------------------------------------------
+# Bloco "Seminários e apresentações" em Palestras (lista em _data/seminars.yml)
+# true mostra o bloco; false o esconde.
+# ------------------------------------------------------------------
+seminars: true
+
+default_lang: pt
+languages: [pt, en]
+
+markdown: kramdown
+kramdown:
+  math_engine: null    # MathJax faz a renderização no navegador
+  input: GFM
+  auto_ids: true
+
+collections:
+  courses:
+    output: true
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: page, lang: pt }
+  - scope: { path: "en/" }
+    values: { lang: en }
+  - scope: { path: "", type: courses }
+    values: { layout: course, section: teaching }
+  - scope: { path: "_courses/pt", type: courses }
+    values: { lang: pt, permalink: "/ensino/:name/" }
+  - scope: { path: "_courses/en", type: courses }
+    values: { lang: en, permalink: "/en/teaching/:name/" }
+
+exclude:
+  - README.md
+  - COMO-EDITAR.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

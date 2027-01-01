@@ -1,0 +1,9 @@
+# Seminários e apresentações / Seminars and presentations
+# Aparecem em Palestras, num bloco separado das palestras em eventos.
+# "slides" e "text" são opcionais: vazio = o link não aparece.
+- title:   { pt: "Métodos espectrais aplicados às equações de Burgers e da onda", en: "Spectral methods for the Burgers and wave equations" }
+  summary: { pt: "Colocação de Fourier para a equação de Burgers periódica e colocação de Chebyshev, com derivadas via FFT, para a equação da onda. O texto complementar traz os códigos em MATLAB e mais simulações.", en: "Fourier collocation for the periodic Burgers equation and Chebyshev collocation, with FFT-based derivatives, for the wave equation. The companion text has the MATLAB code and more simulations." }
+  language: pt               # idioma dos arquivos: pt ou en
+  date: 2022-06-29
+  slides: /assets/files/palestras/metodos-espectrais-slides.pdf
+  text: /assets/files/palestras/metodos-espectrais-texto.pdf

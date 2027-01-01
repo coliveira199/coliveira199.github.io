@@ -1,0 +1,10 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign talks = site.data.talks | sort: "date" | reverse -%}
+<ul class="talks">
+{%- for k in talks %}
+  <li>
+    <span class="talk-date">{{ k.date | date: "%m/%Y" }}</span>
+    <span class="talk-body"><span class="pub-title">{{ k.title }}</span><br>{{ k.event }}, {{ k.place }}{% if k.slides != "" and k.slides %} · <a href="{{ k.slides | relative_url }}">{{ t.slides }}</a>{% endif %}</span>
+  </li>
+{%- endfor %}
+</ul>

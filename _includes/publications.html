@@ -1,0 +1,33 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign order = "preprint,conference,journal,manuscript" | split: "," -%}
+{%- for ty in order %}
+{%- assign items = site.data.publications | where: "type", ty -%}
+{%- if items.size > 0 %}
+<h3 class="pub-group">{{ t.pubtypes[ty] }}</h3>
+<ul class="pubs">
+{%- for p in items %}
+  <li>
+    <span class="pub-title">{{ p.title }}</span>
+    {%- if p.authors %}<br><span class="pub-authors">{{ p.authors }}</span>{% endif %}
+    {%- if p.venue or p.year %}<br><span class="pub-venue">{% if p.venue %}<em>{{ p.venue }}</em>{% if p.year %}, {% endif %}{% endif %}{{ p.year }}</span>{% endif %}
+    {%- if p.summary %}
+    <p class="pub-summary">{{ p.summary[page.lang] }}</p>
+    {%- endif %}
+    {%- capture links %}
+      {%- if p.pdf %}<a href="{{ p.pdf | relative_url }}">{{ t.pdf }}</a>{% endif -%}
+      {%- if p.arxiv %}<a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv</a>{% endif -%}
+      {%- if p.doi %}<a href="https://doi.org/{{ p.doi }}">{% if p.type == "conference" %}{{ t.proceedings }}{% else %}{{ t.journal }}{% endif %}</a>{% endif -%}
+      {%- if p.openreview %}<a href="https://openreview.net/forum?id={{ p.openreview }}">OpenReview</a>{% endif -%}
+      {%- if p.code %}<a href="{{ p.code }}">{{ t.code }}</a>{% endif -%}
+      {%- if p.poster %}<a href="{{ p.poster }}">{{ t.poster }}</a>{% endif -%}
+      {%- if p.talk %}<a href="{{ p.talk }}">{{ t.talk }}</a>{% endif -%}
+      {%- if p.url %}<a href="{{ p.url }}">link</a>{% endif -%}
+    {% endcapture -%}
+    {%- if links contains "<a" %}
+    <p class="pub-links">{{ links | strip }}</p>
+    {%- endif %}
+  </li>
+{%- endfor %}
+</ul>
+{%- endif %}
+{%- endfor %}

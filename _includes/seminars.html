@@ -1,0 +1,19 @@
+{%- assign L = page.lang -%}
+{%- assign t = site.data.i18n[L] -%}
+{%- assign seminars = site.data.seminars | sort: "date" | reverse -%}
+{%- if site.seminars and seminars.size > 0 %}
+<h2>{{ t.seminars.title }}</h2>
+<ul class="talks">
+{%- for k in seminars %}
+  <li>
+    <span class="talk-date">{{ k.date | date: "%m/%Y" }}</span>
+    <div class="talk-body"><span class="pub-title">{{ k.title[L] }}</span>
+      <p class="talk-summary">{{ k.summary[L] }}</p>
+      {%- if k.slides != "" and k.slides or k.text != "" and k.text %}
+      <p class="talk-files">{% if k.slides != "" and k.slides %}<a href="{{ k.slides | relative_url }}">{{ t.seminars.slides }}</a>{% endif %}{% if k.text != "" and k.text %}{% if k.slides != "" and k.slides %} · {% endif %}<a href="{{ k.text | relative_url }}">{{ t.seminars.text }}</a>{% endif %} · {{ t.notes.langs[k.language] }}</p>
+      {%- endif %}
+    </div>
+  </li>
+{%- endfor %}
+</ul>
+{%- endif %}

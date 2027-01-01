@@ -1,0 +1,109 @@
+# Rótulos da interface em cada idioma / Interface labels per language
+pt:
+  home_url: /
+  nav:
+    - { key: home,     title: "Início",     url: "/" }
+    - { key: research, title: "Pesquisa",   url: "/pesquisa/" }
+    - { key: teaching, title: "Ensino",     url: "/ensino/" }
+    - { key: notes,    title: "Notas",      url: "/notas/", optional: notes }
+    - { key: talks,    title: "Palestras",  url: "/palestras/" }
+    - { key: cv,       title: "CV",         url: "/cv/" }
+    - { key: music,    title: "Música",     url: "/musica/", optional: music }
+  switch_label: "English"
+  interests: "Interesses de pesquisa"
+  contact: "Contato"
+  papers: "Artigos e preprints"
+  pubtypes:
+    journal: "Periódicos"
+    conference: "Conferências internacionais"
+    preprint: "Pré-publicações"
+    manuscript: "Manuscritos da tese (em preparação)"
+  preprint: "preprint"
+  courses: "Disciplinas"
+  materials: "Materiais"
+  current: "Atual"
+  past: "Anteriores"
+  updated: "Última atualização"
+  back_teaching: "← Ensino"
+  pdf: "PDF"
+  slides: "slides"
+  code: "Código"
+  journal: "Revista"
+  proceedings: "Anais"
+  poster: "Pôster"
+  talk: "Palestra"
+  cv_pdf: "Currículo em PDF (em inglês)"
+  cv_pdf_short: "CV em PDF (inglês)"
+  seminars:
+    title: "Seminários e apresentações"
+    slides: "Slides"
+    text: "Texto complementar"
+  notes:
+    soon: "em preparação"
+    updated: "atualizada em"
+    langs: { pt: "em português", en: "em inglês" }
+  music:
+    scores: "Partituras"
+    piece: "Título"
+    instruments: { flute: "Flauta (Dó)", tenor: "Sax tenor (Si♭)" }
+    videos: "Vídeos"
+    title: "Música"
+    composer: "Compositor"
+    key: "Tom"
+    instrument: "Instrumento"
+    soon: "em breve"
+    watch: "Assistir no YouTube"
+en:
+  home_url: /en/
+  nav:
+    - { key: home,     title: "Home",       url: "/en/" }
+    - { key: research, title: "Research",   url: "/en/research/" }
+    - { key: teaching, title: "Teaching",   url: "/en/teaching/" }
+    - { key: notes,    title: "Notes",      url: "/en/notes/", optional: notes }
+    - { key: talks,    title: "Talks",      url: "/en/talks/" }
+    - { key: cv,       title: "CV",         url: "/en/cv/" }
+    - { key: music,    title: "Music",      url: "/en/music/", optional: music }
+  switch_label: "Português"
+  interests: "Research interests"
+  contact: "Contact"
+  papers: "Papers and preprints"
+  pubtypes:
+    journal: "Journal articles"
+    conference: "International conferences"
+    preprint: "Preprints"
+    manuscript: "Thesis manuscripts (in preparation)"
+  preprint: "preprint"
+  courses: "Courses"
+  materials: "Materials"
+  current: "Current"
+  past: "Past"
+  updated: "Last updated"
+  back_teaching: "← Teaching"
+  pdf: "PDF"
+  slides: "slides"
+  code: "Code"
+  journal: "Journal"
+  proceedings: "Proceedings"
+  poster: "Poster"
+  talk: "Talk"
+  cv_pdf: "Download the CV as a PDF"
+  cv_pdf_short: "CV (PDF)"
+  seminars:
+    title: "Seminars and presentations"
+    slides: "Slides"
+    text: "Companion text"
+  notes:
+    soon: "in preparation"
+    updated: "updated"
+    langs: { pt: "in Portuguese", en: "in English" }
+  music:
+    scores: "Sheet music"
+    piece: "Title"
+    instruments: { flute: "Flute (C)", tenor: "Tenor sax (B♭)" }
+    videos: "Videos"
+    title: "Music"
+    composer: "Composer"
+    key: "Key"
+    instrument: "Instrument"
+    soon: "coming soon"
+    watch: "Watch on YouTube"

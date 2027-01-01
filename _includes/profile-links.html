@@ -1,0 +1,34 @@
+{%- comment -%}
+Links de perfil da página inicial; os endereços ficam em _config.yml (author).
+Um campo vazio ("") não aparece. / Profile links; empty fields are hidden.
+Icons: Simple Icons (CC0); Lattes from Academicons (SIL OFL 1.1).
+{%- endcomment -%}
+{%- assign a = site.author -%}
+<ul class="links">
+  {% capture mail_icon %}{% include icons/email.svg %}{% endcapture -%}
+  <li>{% include email.html icon=mail_icon %}</li>
+  {%- if a.lattes and a.lattes != "" %}
+  <li><a href="{{ a.lattes }}" rel="me">{% include icons/lattes.svg %}Lattes</a></li>
+  {%- endif %}
+  {%- if a.orcid and a.orcid != "" %}
+  <li><a href="https://orcid.org/{{ a.orcid }}" rel="me">{% include icons/orcid.svg %}ORCID</a></li>
+  {%- endif %}
+  {%- if a.scholar and a.scholar != "" %}
+  <li><a href="{{ a.scholar }}" rel="me">{% include icons/scholar.svg %}Google Scholar</a></li>
+  {%- endif %}
+  {%- if a.arxiv and a.arxiv != "" %}
+  <li><a href="{{ a.arxiv }}" rel="me">{% include icons/arxiv.svg %}arXiv</a></li>
+  {%- endif %}
+  {%- if a.github and a.github != "" %}
+  <li><a href="https://github.com/{{ a.github }}" rel="me">{% include icons/github.svg %}GitHub</a></li>
+  {%- endif %}
+  {%- if a.linkedin and a.linkedin != "" %}
+  <li><a href="{{ a.linkedin }}" rel="me">{% include icons/linkedin.svg %}LinkedIn</a></li>
+  {%- endif %}
+  {%- if a.openreview and a.openreview != "" %}
+  <li><a href="{{ a.openreview }}" rel="me">{% include icons/openreview.svg %}OpenReview</a></li>
+  {%- endif %}
+  {%- if a.cv_pdf and a.cv_pdf != "" %}
+  <li><a href="{{ a.cv_pdf | relative_url }}">{% include icons/pdf.svg %}{{ site.data.i18n[page.lang].cv_pdf_short }}</a></li>
+  {%- endif %}
+</ul>

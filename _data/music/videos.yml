@@ -1,0 +1,8 @@
+# Vídeos do YouTube. "youtube" é o código do vídeo: em
+# https://www.youtube.com/watch?v=AbC123xyz, o código é AbC123xyz.
+# Exemplo:
+# - title: "Flor Amorosa (Callado) — flauta"
+#   youtube: "AbC123xyz"
+#   date: 2026-12-01
+#   note: "Roda de choro no IMPA"
+[]

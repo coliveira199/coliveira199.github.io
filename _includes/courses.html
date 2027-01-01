@@ -1,0 +1,17 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign mine = site.courses | where: "lang", page.lang | sort: "order" | reverse -%}
+{%- assign now = mine | where: "current", true -%}
+{%- if now.size > 0 %}
+<h2>{{ t.current }}</h2>
+<ul class="courses">
+{%- for c in mine %}{% if c.current %}
+  <li>{% if c.materials == false %}{{ c.title }}{% else %}<a href="{{ c.url | relative_url }}">{{ c.title }}</a>{% endif %} <span class="muted">— {% if c.role %}{{ c.role }}, {% endif %}{{ c.institution }}, {{ c.term }}</span></li>
+{%- endif %}{% endfor %}
+</ul>
+{%- endif %}
+<h2>{% if now.size > 0 %}{{ t.past }}{% else %}{{ t.courses }}{% endif %}</h2>
+<ul class="courses">
+{%- for c in mine %}{% unless c.current %}
+  <li>{% if c.materials == false %}{{ c.title }}{% else %}<a href="{{ c.url | relative_url }}">{{ c.title }}</a>{% endif %} <span class="muted">— {% if c.role %}{{ c.role }}, {% endif %}{{ c.institution }}, {{ c.term }}</span></li>
+{%- endunless %}{% endfor %}
+</ul>

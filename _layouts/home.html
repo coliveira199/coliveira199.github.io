@@ -1,0 +1,28 @@
+---
+layout: default
+---
+{%- assign L = page.lang -%}
+{%- assign t = site.data.i18n[L] -%}
+{%- assign prof = site.data.profile -%}
+<section class="profile">
+  <img class="photo" src="{{ site.author.photo | relative_url }}" alt="{{ site.author.name }}" width="180" height="220">
+  <div class="profile-text">
+    <h1 class="name">{{ site.author.full_name | default: site.author.name }}</h1>
+    <p class="position">{{ prof.position[L] }}<br>{{ prof.institution[L] }}</p>
+    <p class="address">{{ prof.advisors[L] }}<br>{{ prof.address[L] }}</p>
+    {% include profile-links.html %}
+  </div>
+</section>
+
+<section class="bio">
+  {{ content }}
+</section>
+
+<section class="interests">
+  <h2>{{ t.interests }}</h2>
+  <ul class="tags">
+    {%- for i in prof.interests[L] %}
+    <li>{{ i }}</li>
+    {%- endfor %}
+  </ul>
+</section>

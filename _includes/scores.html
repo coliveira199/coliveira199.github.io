@@ -1,0 +1,20 @@
+{%- assign t = site.data.i18n[page.lang].music -%}
+<table class="scores">
+  <thead><tr><th>{{ t.piece }}</th><th>{{ t.composer }}</th><th>{{ t.key }}</th><th>{{ t.instrument }}</th><th></th></tr></thead>
+  <tbody>
+  {%- for s in site.data.music.scores %}
+    <tr>
+      <td data-l="{{ t.piece }}"><span class="pub-title">{{ s.title }}</span>{% if s.genre %}<br><span class="muted">{{ s.genre }}</span>{% endif %}</td>
+      <td data-l="{{ t.composer }}">{{ s.composer }}{% if s.year %} <span class="muted">({{ s.year }})</span>{% endif %}</td>
+      <td data-l="{{ t.key }}">{{ s.key }}</td>
+      {%- if s.parts %}
+      <td class="part-names" data-l="{{ t.instrument }}">{% for p in s.parts %}{{ t.instruments[p.instrument] | default: p.instrument }}{% unless forloop.last %}<br>{% endunless %}{% endfor %}</td>
+      <td class="dl">{% for p in s.parts %}<a href="{{ p.pdf | relative_url }}" aria-label="PDF: {{ s.title }}, {{ t.instruments[p.instrument] | default: p.instrument }}"><span class="part-name">{{ t.instruments[p.instrument] | default: p.instrument }}: </span>PDF</a>{% unless forloop.last %}<br>{% endunless %}{% endfor %}</td>
+      {%- else %}
+      <td data-l="{{ t.instrument }}">{{ t.instruments[s.instrument] | default: s.instrument }}</td>
+      <td class="dl">{% if s.pdf and s.pdf != "" %}<a href="{{ s.pdf | relative_url }}">PDF</a>{% else %}<span class="muted">{{ t.soon }}</span>{% endif %}</td>
+      {%- endif %}
+    </tr>
+  {%- endfor %}
+  </tbody>
+</table>

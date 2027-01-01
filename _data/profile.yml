@@ -1,0 +1,34 @@
+# Informações da página inicial (PT e EN) / Home page information (PT and EN)
+position:
+  pt: "Doutorando em Matemática"
+  en: "Ph.D. candidate in Mathematics"
+institution:
+  pt: "Instituto de Matemática Pura e Aplicada (IMPA)"
+  en: "Instituto de Matemática Pura e Aplicada (IMPA)"
+address:
+  pt: "Rio de Janeiro, Brasil"
+  en: "Rio de Janeiro, Brazil"
+advisors:
+  pt: "Orientadores: Jorge P. Zubelli e Roberto I. Oliveira"
+  en: "Advisors: Jorge P. Zubelli and Roberto I. Oliveira"
+interests:
+  pt:
+    - Aprendizado de máquina informado por conhecimento prévio
+    - Problemas inversos e regularização
+    - Métodos de kernel e aprendizado estatístico
+    - Aprendizado online e seleção de portfólios
+    - EDOs neurais e splitting de operadores
+    - Análise numérica e computação científica
+    - Otimização
+    - Modelagem matemática
+    - Dinâmica dos fluidos
+  en:
+    - Machine learning informed by prior knowledge
+    - Inverse problems and regularization
+    - Kernel methods and statistical learning
+    - Online learning and portfolio selection
+    - Neural ODEs and operator splitting
+    - Numerical analysis and scientific computing
+    - Optimization
+    - Mathematical modeling
+    - Fluid dynamics

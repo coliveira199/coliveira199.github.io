@@ -1,0 +1,14 @@
+{%- assign L = page.lang -%}
+{%- assign t = site.data.i18n[L] -%}
+{%- for topic in site.data.notes %}{% if topic.items.size > 0 %}
+<h2>{{ topic.topic[L] }}</h2>
+<ul class="notes">
+{%- for n in topic.items %}
+  <li>
+    {% if n.pdf and n.pdf != "" %}<a class="note-title" href="{{ n.pdf | relative_url }}">{{ n.title[L] }}</a>{% else %}<span class="note-title">{{ n.title[L] }}</span>{% endif %}
+    {% if n.summary[L] != "" %}<p>{{ n.summary[L] }}</p>{% endif %}
+    <p class="note-meta">{% if n.pdf and n.pdf != "" %}PDF {{ t.notes.langs[n.language] }}{% if n.date %} · {{ t.notes.updated }} {{ n.date | date: "%d/%m/%Y" }}{% endif %}{% if n.code and n.code != "" %} · <a href="{{ n.code }}">{{ t.code }}</a>{% endif %}{% else %}{{ t.notes.soon }}{% endif %}</p>
+  </li>
+{%- endfor %}
+</ul>
+{% endif %}{% endfor %}

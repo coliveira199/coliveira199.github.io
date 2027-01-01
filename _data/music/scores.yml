@@ -1,0 +1,58 @@
+# Partituras. Coloque o PDF em assets/files/partituras/ e preencha "pdf".
+# Atenção a direitos autorais: no Brasil a obra entra em domínio público
+# 70 anos após a morte do autor (ex.: Callado, Chiquinha Gonzaga e Nazareth
+# já estão, assim como Anacleto de Medeiros e Zequinha de Abreu;
+# Pixinguinha e Jacob do Bandolim ainda não). Arranjos próprios
+# de obras protegidas também precisam de autorização.
+# key: tom em notação de letras (D = Ré maior, Dm = Ré menor)
+# instrument: flute (flauta, em Dó) ou tenor (sax tenor, em Si♭)
+# Com versões para mais de um instrumento, use "parts" no lugar de
+# "instrument" e "pdf" (veja "Os pintinhos no terreiro"); "key" é o tom real.
+- title: "Flor amorosa"
+  composer: "Joaquim Callado"
+  year: 1880
+  genre: "Polca"
+  key: "C"
+  parts:
+    - { instrument: flute, pdf: /assets/files/partituras/flor-amorosa-flauta.pdf }
+    - { instrument: tenor, pdf: /assets/files/partituras/flor-amorosa-tenor.pdf }
+- title: "Atraente"
+  composer: "Chiquinha Gonzaga"
+  year: 1877
+  genre: "Polca"
+  key: "F"
+  parts:
+    - { instrument: flute, pdf: /assets/files/partituras/atraente-flauta.pdf }
+    - { instrument: tenor, pdf: /assets/files/partituras/atraente-tenor.pdf }
+- title: "Brejeiro"
+  composer: "Ernesto Nazareth"
+  year: 1893
+  genre: "Tango brasileiro"
+  key: "A"
+  parts:
+    - { instrument: flute, pdf: /assets/files/partituras/brejeiro-flauta.pdf }
+    - { instrument: tenor, pdf: /assets/files/partituras/brejeiro-tenor.pdf }
+- title: "Os boêmios"
+  composer: "Anacleto de Medeiros"
+  year: null
+  genre: "Tango brasileiro"
+  key: "C"
+  parts:
+    - { instrument: flute, pdf: /assets/files/partituras/os-boemios-flauta.pdf }
+    - { instrument: tenor, pdf: /assets/files/partituras/os-boemios-tenor.pdf }
+- title: "Tico-tico no fubá"
+  composer: "Zequinha de Abreu"
+  year: 1917
+  genre: "Choro"
+  key: "Am"
+  parts:
+    - { instrument: flute, pdf: /assets/files/partituras/tico-tico-no-fuba-flauta.pdf }
+    - { instrument: tenor, pdf: /assets/files/partituras/tico-tico-no-fuba-tenor.pdf }
+- title: "Os pintinhos no terreiro"
+  composer: "Zequinha de Abreu"
+  year: 1932
+  genre: "Choro"
+  key: "Fm"
+  parts:
+    - { instrument: flute, pdf: /assets/files/partituras/os-pintinhos-no-terreiro-flauta.pdf }
+    - { instrument: tenor, pdf: /assets/files/partituras/os-pintinhos-no-terreiro-tenor.pdf }

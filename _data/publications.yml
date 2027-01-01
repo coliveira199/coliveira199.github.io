@@ -1,0 +1,70 @@
+# Uma entrada por trabalho. type: journal | conference | preprint | manuscript
+# One entry per work.        type: journal | conference | preprint | manuscript
+# Campos opcionais / optional: venue, arxiv, doi, openreview, pdf, code, poster, talk, url
+# summary: uma frase em cada idioma / one sentence per language (pt, en)
+- type: preprint
+  title: "NEXT: physics-informed neuro-spectral exponential time differencing architectures"
+  authors: "M. Marques, L. Mendonça, L. M. Moreira, C. J. Oliveira, V. Balestro, T. Novello, D. Yukimura, P. Petrov, L. Nissenbaum"
+  year: 2026
+  arxiv: "2609.31539"
+  code: "https://github.com/marcioh2m/next"
+  summary:
+    pt: "Combina a representação espectral da NeuSA com integradores exponenciais de alta ordem: a parte linear rígida da EDP é integrada exatamente e uma rede aprende o resto não linear."
+    en: "Combines the spectral representation of NeuSA with high-order exponential integrators: the stiff linear part of the PDE is integrated exactly, and a network learns the nonlinear remainder."
+- type: conference
+  title: "Neuro-spectral architectures with time-domain decomposition"
+  authors: "V. Balestro, M. Marques, L. Mendonça, L. Moreira, C. J. Oliveira, F. Ganacim, T. Novello, P. Petrov, D. Yukimura, L. Nissenbaum"
+  venue: "AI&PDE: ICLR 2026 Workshop on AI and Partial Differential Equations"
+  year: 2026
+  openreview: "sn5fl11bA0"
+  summary:
+    pt: "Estende a NeuSA com decomposição do domínio temporal: a dinâmica aprendida se especializa em cada subintervalo de tempo."
+    en: "Extends NeuSA with time-domain decomposition: the learned dynamics specialize to each time subinterval."
+- type: conference
+  title: "Neuro-spectral architectures for causal physics-informed networks"
+  authors: "A. Bizzi, L. Moreira, M. Marques, L. Mendonça, C. J. Oliveira, V. Balestro, L. S. Fernandez, D. Yukimura, P. Petrov, J. M. Pereira, T. Novello, L. Nissenbaum"
+  venue: "Advances in Neural Information Processing Systems (NeurIPS)"
+  year: 2025
+  arxiv: "2509.04966"
+  doi: "10.52202/085713-1818"
+  openreview: "Aj3wL41C7p"
+  code: "https://github.com/arthur-bizzi/neusa"
+  poster: "https://neurips.cc/virtual/2025/poster/119441"
+  summary:
+    pt: "Apresenta a NeuSA, que projeta a EDP em uma base espectral e integra os coeficientes com uma EDO neural, o que impõe causalidade e melhora a precisão em equações de onda."
+    en: "Introduces NeuSA, which projects the PDE onto a spectral basis and integrates the coefficients with a neural ODE, enforcing causality and improving accuracy on wave equations."
+- type: journal
+  title: "Stable adaptive training for physics-informed neural networks in acoustic wave propagation"
+  authors: "M. Marques, L. Mendonça, A. Bizzi, L. Moreira, C. J. Oliveira, D. Oliveira, L. Fernandez, V. Balestro, J. Pereira, D. Yukimura, T. Novello, P. Petrov, L. Nissenbaum"
+  venue: "JASA Express Letters 5(11):112401"
+  year: 2025
+  doi: "10.1121/10.0039767"
+  summary:
+    pt: "Amostragem adaptativa e condições de contorno absorventes de Higdon mantêm a precisão do estado da arte em acústica submarina com 10 mil pontos de colocação, em vez de 80 mil."
+    en: "Adaptive sampling and Higdon absorbing boundary conditions match state-of-the-art accuracy in underwater acoustics with 10,000 collocation points instead of 80,000."
+- type: journal
+  title: "A proposal to cover stochastic models in chemical engineering education"
+  authors: "C. J. Oliveira, M. T. Santos, A. S. Vianna Jr."
+  venue: "Education for Chemical Engineers 38:86–96"
+  year: 2022
+  doi: "10.1016/j.ece.2021.12.002"
+  summary:
+    pt: "Propõe atividades para ensinar equações diferenciais estocásticas a estudantes de engenharia química, da solução numérica à escolha dos parâmetros, com Maple e Python."
+    en: "Proposes activities for teaching stochastic differential equations to chemical engineering students, from numerical solution to parameter choice, using Maple and Python."
+- type: journal
+  title: "Equações diferenciais estocásticas na Engenharia Química"
+  authors: "A. S. Vianna Jr., C. J. Oliveira"
+  venue: "Vetor (FURG) 30(2):14–21"
+  year: 2021
+  doi: "10.14295/vetor.v30i2.12971"
+  summary:
+    pt: "Introduz os conceitos básicos de equações diferenciais estocásticas, com exemplos clássicos, uma aplicação em engenharia química e trajetórias simuladas em Python."
+    en: "Introduces the basic concepts of stochastic differential equations, with classic examples, a chemical engineering application and sample paths simulated in Python (in Portuguese)."
+- type: manuscript
+  title: "Physics-informed kernel learning: generalization and properties"
+- type: manuscript
+  title: "Neural splitting operators in evolution equations"
+- type: manuscript
+  title: "Functional parameter calibration in compartmental models in epidemiology"
+- type: manuscript
+  title: "Black–Litterman views and online portfolio selection"
